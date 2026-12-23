@@ -1,0 +1,72 @@
+include: package:flutter_lints/flutter.yaml
+
+# Analyzer settings
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: false
+    strict-raw-types: false
+
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+
+  errors:
+    invalid_annotation_target: ignore
+
+# Format preferences
+formatter:
+  trailing_commas: preserve
+
+# Linting rules
+linter:
+  rules:
+    # Safety
+    always_declare_return_types: true
+    cancel_subscriptions: true
+    close_sinks: true
+    unawaited_futures: true
+
+    # Imports & structure
+    always_use_package_imports: true
+    avoid_relative_lib_imports: true
+    depend_on_referenced_packages: true
+    sort_pub_dependencies: true
+
+    # Clean code
+    avoid_redundant_argument_values: true
+    avoid_unused_constructor_parameters: true
+    prefer_final_locals: true
+    prefer_final_fields: true
+    prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_single_quotes: true
+    require_trailing_commas: true
+    unnecessary_this: true
+
+    # Avoid prints
+    avoid_print: true
+
+    # Flutter
+    avoid_unnecessary_containers: true
+    use_key_in_widget_constructors: true
+
+    # Ordering
+    sort_constructors_first: true
+    sort_child_properties_last: true
+
+    # APIs & patterns
+    avoid_positional_boolean_parameters: true
+    use_super_parameters: true
+
+    # Optional quality rules
+    annotate_overrides: true
+    avoid_empty_else: true
+    avoid_returning_null_for_void: true
+
+    # Typing uninitialized variables
+    prefer_typing_uninitialized_variables: true

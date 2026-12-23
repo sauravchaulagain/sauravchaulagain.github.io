@@ -1,0 +1,104 @@
+{
+  "name": "Saurav Chaulagain",
+  "headline": "I build Flutter apps that move money and cargo",
+  "intro": "I'm Saurav, a senior software engineer and Flutter developer in Bhaktapur, Nepal.",
+  "about": "Most of my work is on apps that handle money and deliveries: mobile banking, digital wallets and logistics. I take features from the API to the store release, working in Flutter and Node.js. I have also led releases, mentored junior developers and set code review standards.",
+  "contactTitle": "Have an app to build?\nLet's talk.",
+  "location": "Bhaktapur, Nepal",
+  "email": "sauravchaulagain39@gmail.com",
+  "linkedInUrl": "https://www.linkedin.com/in/saurav-chaulagain/",
+  "cvPath": "saurav_chaulagain_cv.pdf",
+  "stats": [
+    {"value": "300+", "label": "cooperatives with their own mobile banking app"},
+    {"value": "3+ years", "label": "building fintech and logistics apps"},
+    {"value": "2 countries", "label": "using the operations portal: Nepal and Sri Lanka"}
+  ],
+  "projects": [
+    {
+      "icon": "account_balance",
+      "title": "Mobile banking for 300+ cooperatives",
+      "company": "DevanaSoft",
+      "description": "One Flutter codebase, with flavors giving each financial cooperative its own app. I led deployment and full store releases under fintech compliance, and mentored junior developers.",
+      "isFeatured": true,
+      "isDark": false,
+      "backgroundColor": "FFDCC4",
+      "accentColor": "C24E1B",
+      "descriptionColor": "5B3A28",
+      "features": [
+        {"icon": "fingerprint", "title": "Biometric sign-in"},
+        {"icon": "qr_code", "title": "QR payments"},
+        {"icon": "ticket", "title": "Flight and bus tickets"}
+      ]
+    },
+    {
+      "icon": "local_shipping",
+      "title": "Live bidding and trip tracking",
+      "company": "Upaya City Cargo",
+      "description": "I architected real-time vehicle rental bidding over WebSockets, built driver tracking with sub-second latency, and developed the Flutter Web portal used by operations in Nepal and Sri Lanka.",
+      "isFeatured": true,
+      "isDark": true,
+      "backgroundColor": "0B3B75",
+      "accentColor": "0468D7",
+      "descriptionColor": "CFE3F8",
+      "features": [
+        {"icon": "gavel", "title": "Real-time bidding"},
+        {"icon": "location", "title": "Live location"},
+        {"icon": "qr_code", "title": "QR settlements"}
+      ]
+    },
+    {
+      "icon": "wallet",
+      "title": "National payment gateway app",
+      "company": "Namaste Pay",
+      "description": "Contract work on a high-traffic wallet: a smoother transaction journey, better UI components and steadier behavior across Android and iOS.",
+      "isFeatured": false,
+      "isDark": false,
+      "backgroundColor": "D3F0E9",
+      "accentColor": "00796B",
+      "descriptionColor": "2F5750",
+      "features": [
+        {"icon": "payments", "title": "Wallet payments"},
+        {"icon": "api", "title": "REST APIs"},
+        {"icon": "devices", "title": "Android and iOS"}
+      ]
+    },
+    {
+      "icon": "groups",
+      "title": "Community management app",
+      "company": "Lions Club 325i",
+      "description": "Built end to end as a freelancer, with onboarding that uses authentication APIs and automated data validation.",
+      "isFeatured": false,
+      "isDark": false,
+      "backgroundColor": "FFE9A8",
+      "accentColor": "9A5B00",
+      "descriptionColor": "5E4B14",
+      "features": [
+        {"icon": "notifications", "title": "Push notifications"},
+        {"icon": "chat", "title": "In-app messaging"},
+        {"icon": "verified_user", "title": "Member onboarding"}
+      ]
+    }
+  ],
+  "jobs": [
+    {"period": "Dec 2024 to now", "role": "Senior Software Engineer", "company": "Upaya City Cargo"},
+    {"period": "May to Nov 2025", "role": "Mobile Application Developer, contract", "company": "Namaste Pay"},
+    {"period": "Jul 2023 to Dec 2024", "role": "Lead Flutter Developer", "company": "DevanaSoft"},
+    {"period": "Jan to Jun 2023", "role": "Flutter Developer, awarded Best Employee", "company": "Envision Nepal"},
+    {"period": "Freelance", "role": "Mobile Application Developer", "company": "Lions Club 325i"}
+  ],
+  "skills": [
+    {"icon": "code", "title": "Languages and frameworks", "description": "Flutter, Dart, TypeScript, Node.js, React"},
+    {"icon": "account_tree", "title": "State management", "description": "Bloc/Cubit (expert), GetX, Provider"},
+    {"icon": "phone", "title": "Mobile", "description": "Multi-flavor deployment, Shorebird code push, native integrations"},
+    {"icon": "dns", "title": "Backend", "description": "NestJS, Express, REST APIs, Knex"},
+    {"icon": "bolt", "title": "Real-time and maps", "description": "WebSockets (Socket.io), live tracking, Google Maps, Baato Maps"},
+    {"icon": "document_scanner", "title": "AI features", "description": "OCR scanning, AI form filling, development with Claude Code"},
+    {"icon": "cloud", "title": "Cloud and services", "description": "Firebase (FCM, Analytics, Crashlytics), AWS S3, Sparrow SMS, Khalti, Fonepay"},
+    {"icon": "storage", "title": "Databases", "description": "PostgreSQL, MongoDB, MySQL"},
+    {"icon": "build", "title": "Tools", "description": "Git, Docker, CI/CD, Figma, Jira, Trello, Plane, Xcode, Android Studio, VS Code"}
+  ],
+  "education": [
+    {"icon": "school", "title": "Bachelor's in Information Technology", "description": "Texas College of Management & IT, 2019 to 2023"},
+    {"icon": "menu_book", "title": "Higher Secondary (+2) in Science", "description": "D.A.V. College, Jawalakhel, Lalitpur"}
+  ]
+}
