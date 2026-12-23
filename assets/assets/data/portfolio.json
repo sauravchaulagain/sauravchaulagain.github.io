@@ -5,7 +5,8 @@
   "about": "I mostly work on banking, wallet and delivery apps. I use Flutter for the app and Node.js for the backend, and I take a feature all the way from the API to the app stores. I have also led releases, helped junior developers grow and set the rules for code reviews.",
   "contactTitle": "Have an app to build?\nLet's talk.",
   "location": "Bhaktapur, Nepal",
-  "email": "sauravchaulagain39@gmail.com",
+  "emails": ["task.saurav@gmail.com", "sauravchaulagain39@gmail.com"],
+  "phone": "+9779866556708",
   "linkedInUrl": "https://www.linkedin.com/in/saurav-chaulagain/",
   "cvPath": "saurav_chaulagain_cv.pdf",
   "stats": [
@@ -99,6 +100,7 @@
   ],
   "education": [
     {"icon": "school", "title": "Bachelor's in Information Technology", "description": "Texas College of Management & IT, 2019 to 2023"},
-    {"icon": "menu_book", "title": "Higher Secondary (+2) in Science", "description": "D.A.V. College, Jawalakhel, Lalitpur"}
+    {"icon": "menu_book", "title": "Higher Secondary (+2) in Science", "description": "D.A.V. College, Jawalakhel, Lalitpur"},
+    {"icon": "backpack", "title": "School", "description": "Modern Boarding Higher Secondary School"}
   ]
 }
