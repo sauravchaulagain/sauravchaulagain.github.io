@@ -1,4 +1,3 @@
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/app/app_colors.dart';
 import 'package:portfolio/common/constant/constants.dart';
@@ -21,10 +20,12 @@ class PortraitWidget extends StatelessWidget {
           clipBehavior: Clip.none,
           children: [
             Positioned.fill(
-              child: SvgPicture.asset(
+              child: Image.asset(
                 Constants.portraitImage,
-                alignment: Alignment.bottomCenter,
-                semanticsLabel: 'Cartoon portrait of Saurav Chaulagain',
+                // Crops the empty space above the hair and the lower arms.
+                fit: BoxFit.cover,
+                alignment: const Alignment(0, -0.3),
+                semanticLabel: 'Cartoon portrait of Saurav Chaulagain',
               ),
             ),
             _buildBadge(

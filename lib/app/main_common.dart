@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter/semantics.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/app/app.dart';
@@ -16,13 +15,18 @@ Future<void> mainCommon() async {
   SemanticsBinding.instance.ensureSemantics();
 
   // Load the portrait and fonts first, so they don't pop in after the page.
-  const portrait = SvgAssetLoader(Constants.portraitImage);
+  final portraitLoaded = Completer<void>();
+  const AssetImage(Constants.portraitImage)
+      .resolve(ImageConfiguration.empty)
+      .addListener(
+        ImageStreamListener(
+          (_, _) => portraitLoaded.complete(),
+          onError: (_, _) => portraitLoaded.complete(),
+        ),
+      );
   try {
     await Future.wait([
-      svg.cache.putIfAbsent(
-        portrait.cacheKey(null),
-        () => portrait.loadBytes(null),
-      ),
+      portraitLoaded.future,
       GoogleFonts.pendingFonts([
         appTextStyle(16),
         appTextStyle(16, fontWeight: FontWeight.w500),
