@@ -1,56 +1,56 @@
 {
   "name": "Saurav Chaulagain",
-  "headline": "I build Flutter apps that move money and cargo",
+  "headline": "I build Flutter apps for banking and delivery",
   "intro": "I'm Saurav, a senior software engineer and Flutter developer in Bhaktapur, Nepal.",
-  "about": "Most of my work is on apps that handle money and deliveries: mobile banking, digital wallets and logistics. I take features from the API to the store release, working in Flutter and Node.js. I have also led releases, mentored junior developers and set code review standards.",
+  "about": "I mostly work on banking, wallet and delivery apps. I use Flutter for the app and Node.js for the backend, and I take a feature all the way from the API to the app stores. I have also led releases, helped junior developers grow and set the rules for code reviews.",
   "contactTitle": "Have an app to build?\nLet's talk.",
   "location": "Bhaktapur, Nepal",
   "email": "sauravchaulagain39@gmail.com",
   "linkedInUrl": "https://www.linkedin.com/in/saurav-chaulagain/",
   "cvPath": "saurav_chaulagain_cv.pdf",
   "stats": [
-    {"value": "300+", "label": "cooperatives with their own mobile banking app"},
-    {"value": "3+ years", "label": "building fintech and logistics apps"},
-    {"value": "2 countries", "label": "using the operations portal: Nepal and Sri Lanka"}
+    {"value": "300+", "label": "cooperatives with their own banking app"},
+    {"value": "3+ years", "label": "building payment and delivery apps"},
+    {"value": "2 countries", "label": "using the web portal I built: Nepal and Sri Lanka"}
   ],
   "projects": [
     {
       "icon": "account_balance",
       "title": "Mobile banking for 300+ cooperatives",
       "company": "DevanaSoft",
-      "description": "One Flutter codebase, with flavors giving each financial cooperative its own app. I led deployment and full store releases under fintech compliance, and mentored junior developers.",
+      "description": "Each cooperative gets its own app, all built from the same Flutter code. I led the app store releases, made sure they met the rules for finance apps, and helped junior developers.",
       "isFeatured": true,
       "isDark": false,
       "backgroundColor": "FFDCC4",
       "accentColor": "C24E1B",
       "descriptionColor": "5B3A28",
       "features": [
-        {"icon": "fingerprint", "title": "Biometric sign-in"},
+        {"icon": "fingerprint", "title": "Fingerprint login"},
         {"icon": "qr_code", "title": "QR payments"},
         {"icon": "ticket", "title": "Flight and bus tickets"}
       ]
     },
     {
       "icon": "local_shipping",
-      "title": "Live bidding and trip tracking",
+      "title": "Live bidding and driver tracking",
       "company": "Upaya City Cargo",
-      "description": "I architected real-time vehicle rental bidding over WebSockets, built driver tracking with sub-second latency, and developed the Flutter Web portal used by operations in Nepal and Sri Lanka.",
+      "description": "I designed and built live bidding for vehicle rentals, and driver tracking that updates in less than a second. I also built the Flutter web portal that the teams in Nepal and Sri Lanka use.",
       "isFeatured": true,
       "isDark": true,
       "backgroundColor": "0B3B75",
       "accentColor": "0468D7",
       "descriptionColor": "CFE3F8",
       "features": [
-        {"icon": "gavel", "title": "Real-time bidding"},
+        {"icon": "gavel", "title": "Live bidding"},
         {"icon": "location", "title": "Live location"},
-        {"icon": "qr_code", "title": "QR settlements"}
+        {"icon": "qr_code", "title": "QR payments"}
       ]
     },
     {
       "icon": "wallet",
-      "title": "National payment gateway app",
+      "title": "Digital wallet app",
       "company": "Namaste Pay",
-      "description": "Contract work on a high-traffic wallet: a smoother transaction journey, better UI components and steadier behavior across Android and iOS.",
+      "description": "I worked on contract for a wallet app that many people use. I made payments easier, improved the design of the screens and made the app more stable on Android and iOS.",
       "isFeatured": false,
       "isDark": false,
       "backgroundColor": "D3F0E9",
@@ -64,9 +64,9 @@
     },
     {
       "icon": "groups",
-      "title": "Community management app",
+      "title": "Members app for Lions Club",
       "company": "Lions Club 325i",
-      "description": "Built end to end as a freelancer, with onboarding that uses authentication APIs and automated data validation.",
+      "description": "I built the whole app as a freelancer. New members can sign up in the app, and their details are checked automatically.",
       "isFeatured": false,
       "isDark": false,
       "backgroundColor": "FFE9A8",
@@ -74,8 +74,8 @@
       "descriptionColor": "5E4B14",
       "features": [
         {"icon": "notifications", "title": "Push notifications"},
-        {"icon": "chat", "title": "In-app messaging"},
-        {"icon": "verified_user", "title": "Member onboarding"}
+        {"icon": "chat", "title": "Chat in the app"},
+        {"icon": "verified_user", "title": "Member sign-up"}
       ]
     }
   ],
@@ -89,10 +89,10 @@
   "skills": [
     {"icon": "code", "title": "Languages and frameworks", "description": "Flutter, Dart, TypeScript, Node.js, React"},
     {"icon": "account_tree", "title": "State management", "description": "Bloc/Cubit (expert), GetX, Provider"},
-    {"icon": "phone", "title": "Mobile", "description": "Multi-flavor deployment, Shorebird code push, native integrations"},
+    {"icon": "phone", "title": "Mobile", "description": "Many apps from one codebase (flavors), Shorebird updates, native Android and iOS code"},
     {"icon": "dns", "title": "Backend", "description": "NestJS, Express, REST APIs, Knex"},
-    {"icon": "bolt", "title": "Real-time and maps", "description": "WebSockets (Socket.io), live tracking, Google Maps, Baato Maps"},
-    {"icon": "document_scanner", "title": "AI features", "description": "OCR scanning, AI form filling, development with Claude Code"},
+    {"icon": "bolt", "title": "Live updates and maps", "description": "WebSockets (Socket.io), live tracking, Google Maps, Baato Maps"},
+    {"icon": "document_scanner", "title": "AI features", "description": "Reading text from photos (OCR), filling forms with AI, coding with Claude Code"},
     {"icon": "cloud", "title": "Cloud and services", "description": "Firebase (FCM, Analytics, Crashlytics), AWS S3, Sparrow SMS, Khalti, Fonepay"},
     {"icon": "storage", "title": "Databases", "description": "PostgreSQL, MongoDB, MySQL"},
     {"icon": "build", "title": "Tools", "description": "Git, Docker, CI/CD, Figma, Jira, Trello, Plane, Xcode, Android Studio, VS Code"}

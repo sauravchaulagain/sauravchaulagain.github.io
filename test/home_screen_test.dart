@@ -20,7 +20,7 @@ void main() {
       await pumpApp(tester, width);
 
       expect(find.text('View CV'), findsOneWidget);
-      expect(find.text('Community management app'), findsOneWidget);
+      expect(find.text('Members app for Lions Club'), findsOneWidget);
     });
   }
 
