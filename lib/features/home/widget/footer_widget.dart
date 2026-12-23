@@ -31,16 +31,36 @@ class FooterWidget extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 40),
-            CustomRoundedButton(
-              title: portfolio.email,
-              uri: portfolio.emailUri,
-              prefixIcon: Icons.mail_rounded,
-              color: AppColors.white,
-              iconColor: AppColors.appPrimaryColor,
-              horizontalPadding: 28,
-              verticalPadding: 22,
-              fontSize: context.fluid(16, 1.6, 20),
-              fontWeight: FontWeight.w600,
+            Wrap(
+              spacing: 12,
+              runSpacing: 12,
+              children: [
+                for (final email in portfolio.emails)
+                  _buildContactButton(
+                    context,
+                    title: email,
+                    uri: portfolio.emailUri(email),
+                    icon: Icons.mail_rounded,
+                  ),
+                _buildContactButton(
+                  context,
+                  title: portfolio.phone,
+                  uri: portfolio.callUri,
+                  icon: Icons.call_rounded,
+                ),
+                _buildContactButton(
+                  context,
+                  title: 'WhatsApp',
+                  uri: portfolio.whatsAppUri,
+                  icon: Icons.chat_rounded,
+                ),
+                _buildContactButton(
+                  context,
+                  title: 'Viber',
+                  uri: portfolio.viberUri,
+                  icon: Icons.phone_in_talk_rounded,
+                ),
+              ],
             ),
             const SizedBox(height: 112),
             Row(
@@ -71,6 +91,25 @@ class FooterWidget extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildContactButton(
+    BuildContext context, {
+    required String title,
+    required Uri uri,
+    required IconData icon,
+  }) {
+    return CustomRoundedButton(
+      title: title,
+      uri: uri,
+      prefixIcon: icon,
+      color: AppColors.white,
+      iconColor: AppColors.appPrimaryColor,
+      horizontalPadding: 28,
+      verticalPadding: 22,
+      fontSize: context.fluid(16, 1.6, 20),
+      fontWeight: FontWeight.w600,
     );
   }
 }

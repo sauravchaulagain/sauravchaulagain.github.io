@@ -41,7 +41,7 @@ class SkillsWidget extends StatelessWidget {
             const SizedBox(height: 72),
             AppHeading('Education', style: appHeadingStyle(32)),
             const SizedBox(height: 28),
-            _buildGrid(education, columns: context.isDesktop ? 2 : 1),
+            _buildGrid(education, columns: context.isDesktop ? 3 : 1),
           ],
         ),
       ),

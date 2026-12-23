@@ -52,7 +52,7 @@ class NavBarWidget extends StatelessWidget {
           ],
           CustomRoundedButton(
             title: 'Email me',
-            uri: portfolio.emailUri,
+            uri: portfolio.emailUri(portfolio.emails.first),
             color: AppColors.textColor,
             textColor: AppColors.white,
             horizontalPadding: context.isTabletUp ? 22 : 16,

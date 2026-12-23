@@ -45,7 +45,10 @@ class CustomRoundedButton extends StatelessWidget {
 
     return Link(
       uri: link,
-      target: link.isScheme('mailto') ? LinkTarget.self : LinkTarget.blank,
+      // Mail, call and Viber links open an app, so they need no new tab.
+      target: link.scheme.startsWith('http')
+          ? LinkTarget.blank
+          : LinkTarget.self,
       builder: (context, followLink) => _buildButton(followLink),
     );
   }

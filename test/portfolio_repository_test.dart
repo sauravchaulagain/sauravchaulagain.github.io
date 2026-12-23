@@ -12,5 +12,14 @@ void main() {
     expect(response.status, Status.success, reason: response.message);
     expect(response.data!.projects, isNotEmpty);
     expect(response.data!.skills, isNotEmpty);
+    expect(response.data!.callUri.toString(), 'tel:+9779866556708');
+    expect(
+      response.data!.whatsAppUri.toString(),
+      'https://wa.me/9779866556708',
+    );
+    expect(
+      response.data!.viberUri.toString(),
+      'viber://chat?number=%2B9779866556708',
+    );
   });
 }

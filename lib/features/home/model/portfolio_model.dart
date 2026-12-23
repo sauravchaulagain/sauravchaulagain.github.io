@@ -11,7 +11,8 @@ class PortfolioModel {
     required this.about,
     required this.contactTitle,
     required this.location,
-    required this.email,
+    required this.emails,
+    required this.phone,
     required this.linkedInUrl,
     required this.cvPath,
     required this.stats,
@@ -29,7 +30,8 @@ class PortfolioModel {
       about: json['about'] as String,
       contactTitle: json['contactTitle'] as String,
       location: json['location'] as String,
-      email: json['email'] as String,
+      emails: (json['emails'] as List).cast<String>(),
+      phone: json['phone'] as String,
       linkedInUrl: json['linkedInUrl'] as String,
       cvPath: json['cvPath'] as String,
       stats: _parseList(json['stats'], StatModel.fromJson),
@@ -46,7 +48,12 @@ class PortfolioModel {
   final String about;
   final String contactTitle;
   final String location;
-  final String email;
+
+  /// The first one is used by the "Email me" button.
+  final List<String> emails;
+
+  /// With country code, like +9779800000000.
+  final String phone;
   final String linkedInUrl;
   final String cvPath;
   final List<StatModel> stats;
@@ -55,12 +62,22 @@ class PortfolioModel {
   final List<IconItemModel> skills;
   final List<IconItemModel> education;
 
-  Uri get emailUri => Uri(scheme: 'mailto', path: email);
+  Uri get callUri => Uri(scheme: 'tel', path: phone);
+
+  Uri get whatsAppUri => Uri.https('wa.me', phone.replaceFirst('+', ''));
+
+  Uri get viberUri => Uri(
+    scheme: 'viber',
+    host: 'chat',
+    queryParameters: {'number': phone},
+  );
 
   Uri get linkedInUri => Uri.parse(linkedInUrl);
 
   /// The CV is served from `web/`, next to index.html.
   Uri get cvUri => Uri.base.resolve(cvPath);
+
+  Uri emailUri(String email) => Uri(scheme: 'mailto', path: email);
 
   static List<T> _parseList<T>(
     dynamic json,

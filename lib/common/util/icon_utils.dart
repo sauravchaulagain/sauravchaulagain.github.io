@@ -6,6 +6,7 @@ class IconUtils {
     'account_balance': Icons.account_balance_rounded,
     'account_tree': Icons.account_tree_rounded,
     'api': Icons.api_rounded,
+    'backpack': Icons.backpack_rounded,
     'bolt': Icons.bolt_rounded,
     'build': Icons.build_rounded,
     'chat': Icons.chat_rounded,
