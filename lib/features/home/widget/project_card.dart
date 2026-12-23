@@ -16,13 +16,16 @@ class ProjectCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return HoverCard(
       color: project.backgroundColor,
-      padding: context.fluid(28, 3.2, 44),
+      padding: context.fluid(20, 3.2, 44),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        spacing: 28,
+        spacing: 24,
         children: [
-          ProjectDetailWidget(project: project, titleSize: 30),
+          ProjectDetailWidget(
+            project: project,
+            titleSize: context.fluid(26, 2.2, 30),
+          ),
           Wrap(
             spacing: 8,
             runSpacing: 8,

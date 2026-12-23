@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/app/app_colors.dart';
 import 'package:portfolio/common/theme/app_text_style.dart';
+import 'package:portfolio/common/util/size_utils.dart';
 import 'package:portfolio/common/widget/app_heading.dart';
 import 'package:portfolio/features/home/model/project_model.dart';
 
@@ -24,10 +25,10 @@ class ProjectDetailWidget extends StatelessWidget {
       children: [
         Icon(
           project.icon,
-          size: 68,
+          size: context.fluid(48, 4.8, 68),
           color: project.isDark ? AppColors.white : project.accentColor,
         ),
-        const SizedBox(height: 22),
+        const SizedBox(height: 16),
         AppHeading(
           project.title,
           level: 3,

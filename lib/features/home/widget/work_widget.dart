@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:portfolio/app/app_dimension.dart';
 import 'package:portfolio/common/enum/home_section_enum.dart';
 import 'package:portfolio/common/util/size_utils.dart';
 import 'package:portfolio/common/widget/app_heading.dart';
@@ -20,20 +19,20 @@ class WorkWidget extends StatelessWidget {
     final others = projects.where((e) => !e.isFeatured);
 
     return PageSection(
-      topPadding: 120,
+      topPadding: context.sectionSpacing,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        spacing: AppDimension.cardSpacing,
+        spacing: context.edgeSpacing,
         children: [
           Padding(
-            padding: const EdgeInsets.only(bottom: 16),
+            padding: const EdgeInsets.only(bottom: 8),
             child: AppHeading(HomeSectionEnum.work.title),
           ),
           for (final (index, project) in featured.indexed)
             FeaturedProjectCard(project: project, isReversed: index.isOdd),
           EqualHeightGrid(
-            columns: context.isDesktop ? 2 : 1,
-            spacing: AppDimension.cardSpacing,
+            columns: context.isTabletUp ? 2 : 1,
+            spacing: context.edgeSpacing,
             children: [
               for (final project in others) ProjectCard(project: project),
             ],

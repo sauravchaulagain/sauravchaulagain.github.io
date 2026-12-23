@@ -8,6 +8,13 @@ extension SizeUtils on BuildContext {
 
   bool get isDesktop => screenWidth >= AppDimension.desktopWidth;
 
+  /// Space between the content and the sides of the screen.
+  double get edgeSpacing =>
+      isTabletUp ? AppDimension.edgeSpacing : AppDimension.phoneEdgeSpacing;
+
+  /// Space above and below each section of the page.
+  double get sectionSpacing => fluid(72, 8.5, 120);
+
   /// A size that is [percent] of the screen width, kept within [min] and [max].
   double fluid(double min, double percent, double max) =>
       (screenWidth * percent / 100).clamp(min, max);

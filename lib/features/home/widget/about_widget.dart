@@ -4,6 +4,7 @@ import 'package:portfolio/common/enum/home_section_enum.dart';
 import 'package:portfolio/common/theme/app_text_style.dart';
 import 'package:portfolio/common/util/size_utils.dart';
 import 'package:portfolio/common/widget/app_heading.dart';
+import 'package:portfolio/common/widget/equal_height_grid.dart';
 import 'package:portfolio/common/widget/page_section.dart';
 import 'package:portfolio/features/home/model/stat_model.dart';
 
@@ -16,20 +17,23 @@ class AboutWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return PageSection(
-      topPadding: 112,
+      topPadding: context.sectionSpacing,
       child: context.isDesktop
           ? Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               spacing: 96,
               children: [
                 Expanded(flex: 7, child: _buildAbout(context)),
-                Expanded(flex: 5, child: _buildStats()),
+                Expanded(flex: 5, child: _buildStats(columns: 1)),
               ],
             )
           : Column(
               crossAxisAlignment: CrossAxisAlignment.start,
-              spacing: 44,
-              children: [_buildAbout(context), _buildStats()],
+              spacing: 36,
+              children: [
+                _buildAbout(context),
+                _buildStats(columns: context.isTabletUp ? 3 : 1),
+              ],
             ),
     );
   }
@@ -37,18 +41,18 @@ class AboutWidget extends StatelessWidget {
   Widget _buildAbout(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
-      spacing: 28,
+      spacing: context.fluid(16, 2, 28),
       children: [
         AppHeading(HomeSectionEnum.about.title),
-        Text(about, style: appTextStyle(context.fluid(18, 1.5, 21))),
+        Text(about, style: appTextStyle(context.fluid(17, 1.5, 21))),
       ],
     );
   }
 
-  Widget _buildStats() {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      spacing: 26,
+  Widget _buildStats({required int columns}) {
+    return EqualHeightGrid(
+      columns: columns,
+      spacing: 24,
       children: [
         for (final stat in stats)
           Column(

@@ -20,13 +20,18 @@ class HeroWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final sidePadding = context.fluid(24, 5.4, 78);
+    final sidePadding = context.fluid(20, 5.4, 78);
 
     return Center(
       child: Container(
         width: double.infinity,
         constraints: const BoxConstraints(maxWidth: AppDimension.heroMaxWidth),
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
+        padding: EdgeInsets.fromLTRB(
+          context.edgeSpacing,
+          8,
+          context.edgeSpacing,
+          0,
+        ),
         child: Container(
           clipBehavior: Clip.antiAlias,
           decoration: BoxDecoration(
@@ -35,23 +40,30 @@ class HeroWidget extends StatelessWidget {
           ),
           padding: EdgeInsets.fromLTRB(
             sidePadding,
-            context.isDesktop ? 64 : 40,
+            context.fluid(32, 5, 64),
             sidePadding,
             0,
           ),
-          child: context.isDesktop
+          child: context.isTabletUp
               ? Row(
-                  spacing: 48,
+                  // Keeps the portrait on the bottom edge of the card.
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  spacing: context.fluid(24, 3.4, 48),
                   children: [
                     Expanded(flex: 6, child: _buildText(context)),
-                    const Expanded(flex: 5, child: PortraitWidget(height: 500)),
+                    Expanded(
+                      flex: 5,
+                      child: PortraitWidget(
+                        height: context.fluid(340, 38, 500),
+                      ),
+                    ),
                   ],
                 )
               : Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     _buildText(context),
-                    const PortraitWidget(height: 340),
+                    PortraitWidget(height: context.fluid(270, 80, 360)),
                   ],
                 ),
         ),
@@ -61,27 +73,38 @@ class HeroWidget extends StatelessWidget {
 
   Widget _buildText(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.only(bottom: context.isDesktop ? 64 : 24),
+      padding: EdgeInsets.only(
+        bottom: context.isTabletUp ? context.fluid(40, 5.6, 80) : 28,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           AppHeading(
             portfolio.headline,
             level: 1,
-            style: appHeadingStyle(context.fluid(42, 5.2, 74), height: 1.03),
-          ),
-          const SizedBox(height: 24),
-          ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 520),
-            child: Text(
-              portfolio.intro,
-              style: appTextStyle(20, color: AppColors.heroText, height: 1.5),
+            style: appHeadingStyle(
+              context.isTabletUp
+                  ? context.fluid(40, 5.2, 74)
+                  : context.fluid(30, 9.4, 46),
+              height: 1.05,
             ),
           ),
-          const SizedBox(height: 34),
+          SizedBox(height: context.fluid(16, 1.8, 24)),
+          ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 460),
+            child: Text(
+              portfolio.intro,
+              style: appTextStyle(
+                context.fluid(17, 1.5, 20),
+                color: AppColors.heroText,
+                height: 1.5,
+              ),
+            ),
+          ),
+          SizedBox(height: context.fluid(24, 2.5, 34)),
           Wrap(
-            spacing: 12,
-            runSpacing: 12,
+            spacing: 10,
+            runSpacing: 10,
             crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               CustomRoundedButton(
@@ -90,18 +113,15 @@ class HeroWidget extends StatelessWidget {
                 suffixIcon: Icons.arrow_downward_rounded,
                 color: AppColors.appPrimaryColor,
                 textColor: AppColors.white,
-              ),
-              CustomRoundedButton(
-                title: 'View CV',
-                uri: portfolio.cvUri,
-                suffixIcon: Icons.description_rounded,
-                color: AppColors.white,
+                horizontalPadding: context.isTabletUp ? 26 : 18,
+                fontSize: context.isTabletUp ? 18 : 16,
               ),
               CustomRoundedButton(
                 title: 'LinkedIn',
                 uri: portfolio.linkedInUri,
                 suffixIcon: Icons.arrow_outward_rounded,
-                horizontalPadding: 16,
+                horizontalPadding: context.isTabletUp ? 16 : 8,
+                fontSize: context.isTabletUp ? 18 : 16,
               ),
             ],
           ),

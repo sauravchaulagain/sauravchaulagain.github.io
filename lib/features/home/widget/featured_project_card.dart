@@ -21,7 +21,7 @@ class FeaturedProjectCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final detail = ProjectDetailWidget(
       project: project,
-      titleSize: context.fluid(28, 2.9, 40),
+      titleSize: context.fluid(26, 2.9, 40),
     );
     final columns = [
       Expanded(flex: 11, child: detail),
@@ -30,36 +30,40 @@ class FeaturedProjectCard extends StatelessWidget {
 
     return HoverCard(
       color: project.backgroundColor,
-      padding: context.fluid(28, 4.6, 64),
-      child: context.isDesktop
+      padding: context.fluid(20, 4.4, 64),
+      child: context.isTabletUp
           ? Row(
-              spacing: 72,
+              spacing: context.fluid(32, 5, 72),
               children: isReversed ? columns.reversed.toList() : columns,
             )
-          : Column(spacing: 36, children: [detail, _buildFeatures()]),
+          : Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              spacing: 24,
+              children: [detail, _buildFeatures()],
+            ),
     );
   }
 
   Widget _buildFeatures() {
     return Column(
-      spacing: 14,
+      spacing: 12,
       children: [
         for (final feature in project.features)
           Container(
-            padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 18),
+            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
             decoration: BoxDecoration(
               color: AppColors.white,
               borderRadius: BorderRadius.circular(20),
             ),
             child: Row(
-              spacing: 18,
+              spacing: 14,
               children: [
-                Icon(feature.icon, size: 34, color: project.accentColor),
+                Icon(feature.icon, size: 28, color: project.accentColor),
                 Expanded(
                   child: Text(
                     feature.title,
                     style: appTextStyle(
-                      19,
+                      17,
                       fontWeight: FontWeight.w500,
                       height: 1.4,
                     ),

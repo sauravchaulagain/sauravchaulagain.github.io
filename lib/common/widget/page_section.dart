@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/app/app_dimension.dart';
+import 'package:portfolio/common/util/size_utils.dart';
 
 /// Keeps content in the centered page column.
 class PageSection extends StatelessWidget {
@@ -21,9 +22,9 @@ class PageSection extends StatelessWidget {
         width: double.infinity,
         constraints: const BoxConstraints(maxWidth: AppDimension.pageMaxWidth),
         padding: EdgeInsets.fromLTRB(
-          AppDimension.edgeSpacing,
+          context.edgeSpacing,
           topPadding,
-          AppDimension.edgeSpacing,
+          context.edgeSpacing,
           bottomPadding,
         ),
         child: child,

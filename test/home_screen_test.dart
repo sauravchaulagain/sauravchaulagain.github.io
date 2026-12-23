@@ -15,11 +15,11 @@ Future<void> pumpApp(WidgetTester tester, double width) async {
 
 void main() {
   // Overflowing layouts throw in tests, so each width checks for them.
-  for (final width in [360.0, 800.0, 1000.0, 1440.0]) {
+  for (final width in [320.0, 360.0, 412.0, 760.0, 800.0, 1000.0, 1440.0]) {
     testWidgets('lays out at $width wide', (tester) async {
       await pumpApp(tester, width);
 
-      expect(find.text('View CV'), findsOneWidget);
+      expect(find.text('See my work'), findsOneWidget);
       expect(find.text('Members app for Lions Club'), findsOneWidget);
     });
   }
@@ -62,6 +62,6 @@ void main() {
     isOffline = false;
     await tester.tap(find.text('Try again'));
     await tester.pumpAndSettle();
-    expect(find.text('View CV'), findsOneWidget);
+    expect(find.text('See my work'), findsOneWidget);
   });
 }

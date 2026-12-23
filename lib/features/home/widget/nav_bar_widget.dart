@@ -34,7 +34,7 @@ class NavBarWidget extends StatelessWidget {
                 onPressed: onNameTap,
                 horizontalPadding: 0,
                 verticalPadding: 12,
-                fontSize: context.isTabletUp ? 19 : 17,
+                fontSize: context.isTabletUp ? 19 : 16,
                 fontWeight: FontWeight.w600,
               ),
             ),
@@ -44,7 +44,7 @@ class NavBarWidget extends StatelessWidget {
               CustomRoundedButton(
                 title: section.title,
                 onPressed: () => onSectionTap(section),
-                horizontalPadding: 14,
+                horizontalPadding: context.isDesktop ? 14 : 10,
                 verticalPadding: 12,
                 fontSize: 17,
               ),

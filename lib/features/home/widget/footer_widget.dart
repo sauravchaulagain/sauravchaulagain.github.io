@@ -14,80 +14,65 @@ class FooterWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final buttons = [
+      for (final email in portfolio.emails)
+        _buildContactButton(
+          context,
+          title: email,
+          uri: portfolio.emailUri(email),
+          icon: Icons.mail_rounded,
+        ),
+      _buildContactButton(
+        context,
+        title: portfolio.phone,
+        uri: portfolio.callUri,
+        icon: Icons.call_rounded,
+      ),
+      _buildContactButton(
+        context,
+        title: 'WhatsApp',
+        uri: portfolio.whatsAppUri,
+        icon: Icons.chat_rounded,
+      ),
+      _buildContactButton(
+        context,
+        title: 'Viber',
+        uri: portfolio.viberUri,
+        icon: Icons.phone_in_talk_rounded,
+      ),
+      _buildContactButton(
+        context,
+        title: 'LinkedIn',
+        uri: portfolio.linkedInUri,
+        icon: Icons.link_rounded,
+      ),
+    ];
+
     return ColoredBox(
       color: AppColors.appPrimaryColor,
       child: PageSection(
-        topPadding: 120,
-        bottomPadding: 36,
+        topPadding: context.sectionSpacing,
+        bottomPadding: context.sectionSpacing,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             AppHeading(
               portfolio.contactTitle,
               style: appHeadingStyle(
-                context.fluid(40, 5.6, 80),
+                context.fluid(34, 5.6, 80),
                 color: AppColors.white,
                 height: 1.02,
               ),
             ),
-            const SizedBox(height: 40),
-            Wrap(
-              spacing: 12,
-              runSpacing: 12,
-              children: [
-                for (final email in portfolio.emails)
-                  _buildContactButton(
-                    context,
-                    title: email,
-                    uri: portfolio.emailUri(email),
-                    icon: Icons.mail_rounded,
-                  ),
-                _buildContactButton(
-                  context,
-                  title: portfolio.phone,
-                  uri: portfolio.callUri,
-                  icon: Icons.call_rounded,
-                ),
-                _buildContactButton(
-                  context,
-                  title: 'WhatsApp',
-                  uri: portfolio.whatsAppUri,
-                  icon: Icons.chat_rounded,
-                ),
-                _buildContactButton(
-                  context,
-                  title: 'Viber',
-                  uri: portfolio.viberUri,
-                  icon: Icons.phone_in_talk_rounded,
-                ),
-              ],
-            ),
-            const SizedBox(height: 112),
-            Row(
-              children: [
-                const Icon(
-                  Icons.location_on_rounded,
-                  size: 22,
-                  color: AppColors.white,
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    portfolio.location,
-                    style: appTextStyle(17, color: AppColors.white),
-                  ),
-                ),
-                CustomRoundedButton(
-                  title: 'LinkedIn',
-                  uri: portfolio.linkedInUri,
-                  suffixIcon: Icons.arrow_outward_rounded,
-                  textColor: AppColors.white,
-                  horizontalPadding: 12,
-                  verticalPadding: 12,
-                  fontSize: 17,
-                ),
-              ],
-            ),
+            SizedBox(height: context.fluid(28, 3, 40)),
+            if (context.isTabletUp)
+              Wrap(spacing: 12, runSpacing: 12, children: buttons)
+            else
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 12,
+                children: buttons,
+              ),
           ],
         ),
       ),
@@ -106,9 +91,9 @@ class FooterWidget extends StatelessWidget {
       prefixIcon: icon,
       color: AppColors.white,
       iconColor: AppColors.appPrimaryColor,
-      horizontalPadding: 28,
-      verticalPadding: 22,
-      fontSize: context.fluid(16, 1.6, 20),
+      horizontalPadding: 24,
+      verticalPadding: 20,
+      fontSize: context.fluid(16, 1.4, 18),
       fontWeight: FontWeight.w600,
     );
   }

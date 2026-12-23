@@ -30,17 +30,17 @@ class SkillsWidget extends StatelessWidget {
     return ColoredBox(
       color: AppColors.sectionBackground,
       child: PageSection(
-        topPadding: 112,
-        bottomPadding: 112,
+        topPadding: context.sectionSpacing,
+        bottomPadding: context.sectionSpacing,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             AppHeading(HomeSectionEnum.skills.title),
-            const SizedBox(height: 40),
-            _buildGrid(skills, columns: skillColumns),
-            const SizedBox(height: 72),
-            AppHeading('Education', style: appHeadingStyle(32)),
             const SizedBox(height: 28),
+            _buildGrid(skills, columns: skillColumns),
+            const SizedBox(height: 56),
+            AppHeading('Education', style: appHeadingStyle(32)),
+            const SizedBox(height: 20),
             _buildGrid(education, columns: context.isDesktop ? 3 : 1),
           ],
         ),
@@ -55,7 +55,7 @@ class SkillsWidget extends StatelessWidget {
       children: [
         for (final item in items)
           Container(
-            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 26),
+            padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
               color: AppColors.white,
               borderRadius: BorderRadius.circular(
@@ -64,9 +64,9 @@ class SkillsWidget extends StatelessWidget {
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
-              spacing: 18,
+              spacing: 14,
               children: [
-                Icon(item.icon, size: 34, color: AppColors.appPrimaryColor),
+                Icon(item.icon, size: 28, color: AppColors.appPrimaryColor),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -78,7 +78,7 @@ class SkillsWidget extends StatelessWidget {
                       ),
                       Text(
                         item.description,
-                        style: appTextStyle(17, color: AppColors.textMuted),
+                        style: appTextStyle(16, color: AppColors.textMuted),
                       ),
                     ],
                   ),

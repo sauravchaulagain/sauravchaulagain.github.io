@@ -15,17 +15,17 @@ class ExperienceWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return PageSection(
-      topPadding: 128,
-      bottomPadding: 128,
+      topPadding: context.sectionSpacing,
+      bottomPadding: context.sectionSpacing,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           AppHeading(HomeSectionEnum.experience.title),
-          const SizedBox(height: 40),
+          const SizedBox(height: 28),
           for (final job in jobs)
             Container(
               width: double.infinity,
-              padding: const EdgeInsets.symmetric(vertical: 24),
+              padding: const EdgeInsets.symmetric(vertical: 20),
               decoration: const BoxDecoration(
                 border: Border(top: BorderSide(color: AppColors.border)),
               ),
@@ -39,13 +39,13 @@ class ExperienceWidget extends StatelessWidget {
   Widget _buildJob(BuildContext context, JobModel job) {
     final period = Text(
       job.period,
-      style: appTextStyle(18, color: AppColors.textMuted),
+      style: appTextStyle(17, color: AppColors.textMuted),
     );
     final role = Text(
       job.role,
-      style: appTextStyle(18, fontWeight: FontWeight.w600),
+      style: appTextStyle(17, fontWeight: FontWeight.w600),
     );
-    final company = Text(job.company, style: appTextStyle(18));
+    final company = Text(job.company, style: appTextStyle(17));
 
     if (!context.isTabletUp) {
       return Column(
@@ -57,11 +57,11 @@ class ExperienceWidget extends StatelessWidget {
 
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
-      spacing: 32,
+      spacing: 24,
       children: [
-        SizedBox(width: 220, child: period),
+        SizedBox(width: context.fluid(190, 18, 220), child: period),
         Expanded(child: role),
-        SizedBox(width: 220, child: company),
+        SizedBox(width: context.fluid(155, 18, 220), child: company),
       ],
     );
   }
