@@ -1,18 +1,22 @@
 {
   "name": "Saurav Chaulagain",
   "headline": "I build Flutter apps for banking and delivery",
-  "intro": "I'm Saurav, a senior software engineer and Flutter developer in Bhaktapur, Nepal.",
+  "intro": "I'm Saurav, a senior software engineer and Flutter developer.",
   "about": "I mostly work on banking, wallet and delivery apps. I use Flutter for the app and Node.js for the backend, and I take a feature all the way from the API to the app stores. I have also led releases, helped junior developers grow and set the rules for code reviews.",
   "contactTitle": "Have an app to build?\nLet's talk.",
-  "location": "Bhaktapur, Nepal",
-  "emails": ["task.saurav@gmail.com", "sauravchaulagain39@gmail.com"],
+  "emails": ["task.saurav@gmail.com"],
   "phone": "+9779866556708",
   "linkedInUrl": "https://www.linkedin.com/in/saurav-chaulagain/",
-  "cvPath": "saurav_chaulagain_cv.pdf",
   "stats": [
-    {"value": "300+", "label": "cooperatives with their own banking app"},
-    {"value": "4+ years", "label": "of experience building payment and delivery apps"},
-    {"value": "2 countries", "label": "using the web portal I built: Nepal and Sri Lanka"}
+    { "value": "300+", "label": "cooperatives with their own banking app" },
+    {
+      "value": "4+ years",
+      "label": "of experience building payment and delivery apps"
+    },
+    {
+      "value": "2 countries",
+      "label": "using the web portal I helped build: Nepal and Sri Lanka"
+    }
   ],
   "projects": [
     {
@@ -26,25 +30,25 @@
       "accentColor": "C24E1B",
       "descriptionColor": "5B3A28",
       "features": [
-        {"icon": "fingerprint", "title": "Fingerprint login"},
-        {"icon": "qr_code", "title": "QR payments"},
-        {"icon": "ticket", "title": "Flight and bus tickets"}
+        { "icon": "fingerprint", "title": "Fingerprint login" },
+        { "icon": "qr_code", "title": "QR payments" },
+        { "icon": "ticket", "title": "Utility payments and ticketing" }
       ]
     },
     {
       "icon": "local_shipping",
       "title": "Live bidding and driver tracking",
       "company": "Upaya City Cargo",
-      "description": "I designed and built live bidding for vehicle rentals, and driver tracking that updates in less than a second. I also built the Flutter web portal that the teams in Nepal and Sri Lanka use.",
+      "description": "I was part of the team that built this. I worked on the app side of live bidding for vehicle rentals, driver tracking that updates in less than a second, and the Flutter web portal that the teams in Nepal and Sri Lanka use.",
       "isFeatured": true,
       "isDark": true,
       "backgroundColor": "0B3B75",
       "accentColor": "0468D7",
       "descriptionColor": "CFE3F8",
       "features": [
-        {"icon": "gavel", "title": "Live bidding"},
-        {"icon": "location", "title": "Live location"},
-        {"icon": "qr_code", "title": "QR payments"}
+        { "icon": "gavel", "title": "Live bidding" },
+        { "icon": "location", "title": "Live location" },
+        { "icon": "qr_code", "title": "QR payments" }
       ]
     },
     {
@@ -58,9 +62,9 @@
       "accentColor": "00796B",
       "descriptionColor": "2F5750",
       "features": [
-        {"icon": "payments", "title": "Wallet payments"},
-        {"icon": "api", "title": "REST APIs"},
-        {"icon": "devices", "title": "Android and iOS"}
+        { "icon": "payments", "title": "Wallet payments" },
+        { "icon": "api", "title": "REST APIs" },
+        { "icon": "devices", "title": "Android and iOS" }
       ]
     },
     {
@@ -74,33 +78,101 @@
       "accentColor": "9A5B00",
       "descriptionColor": "5E4B14",
       "features": [
-        {"icon": "notifications", "title": "Push notifications"},
-        {"icon": "chat", "title": "Chat in the app"},
-        {"icon": "verified_user", "title": "Member sign-up"}
+        { "icon": "notifications", "title": "Push notifications" },
+        { "icon": "chat", "title": "Chat in the app" },
+        { "icon": "verified_user", "title": "Member sign-up" }
       ]
     }
   ],
   "jobs": [
-    {"period": "Dec 2024 to now", "role": "Senior Software Engineer", "company": "Upaya City Cargo"},
-    {"period": "May to Nov 2025", "role": "Mobile Application Developer, contract", "company": "Namaste Pay"},
-    {"period": "Jul 2023 to Dec 2024", "role": "Lead Flutter Developer", "company": "DevanaSoft"},
-    {"period": "Jan to Jun 2023", "role": "Flutter Developer, awarded Best Employee", "company": "Envision Nepal"},
-    {"period": "Freelance", "role": "Mobile Application Developer", "company": "Lions Club 325i"}
+    {
+      "period": "Dec 2024 to now",
+      "role": "Senior Software Engineer",
+      "company": "Upaya City Cargo"
+    },
+    {
+      "period": "May to Nov 2025",
+      "role": "Mobile Application Developer, contract",
+      "company": "Namaste Pay"
+    },
+    {
+      "period": "Jul 2023 to Dec 2024",
+      "role": "Lead Flutter Developer",
+      "company": "DevanaSoft"
+    },
+    {
+      "period": "Jan to Jun 2023",
+      "role": "Flutter Developer, awarded Best Employee",
+      "company": "Envision Nepal"
+    },
+    {
+      "period": "Freelance",
+      "role": "Mobile Application Developer",
+      "company": "Lions Club 325i"
+    }
   ],
   "skills": [
-    {"icon": "code", "title": "Languages and frameworks", "description": "Flutter, Dart, TypeScript, Node.js, React"},
-    {"icon": "account_tree", "title": "State management", "description": "Bloc/Cubit (expert), GetX, Provider"},
-    {"icon": "phone", "title": "Mobile", "description": "Many apps from one codebase (flavors), Shorebird updates, native Android and iOS code"},
-    {"icon": "dns", "title": "Backend", "description": "NestJS, Express, REST APIs, Knex"},
-    {"icon": "bolt", "title": "Live updates and maps", "description": "WebSockets (Socket.io), live tracking, Google Maps, Baato Maps"},
-    {"icon": "document_scanner", "title": "AI features", "description": "Reading text from photos (OCR), filling forms with AI, coding with Claude Code"},
-    {"icon": "cloud", "title": "Cloud and services", "description": "Firebase (FCM, Analytics, Crashlytics), AWS S3, Sparrow SMS, Khalti, Fonepay"},
-    {"icon": "storage", "title": "Databases", "description": "PostgreSQL, MongoDB, MySQL"},
-    {"icon": "build", "title": "Tools", "description": "Git, Docker, CI/CD, Figma, Jira, Trello, Plane, Xcode, Android Studio, VS Code"}
+    {
+      "icon": "code",
+      "title": "Languages and frameworks",
+      "description": "Flutter, Dart, TypeScript, Node.js, React"
+    },
+    {
+      "icon": "account_tree",
+      "title": "State management",
+      "description": "Bloc/Cubit (expert), GetX, Provider"
+    },
+    {
+      "icon": "phone",
+      "title": "Mobile",
+      "description": "Many apps from one codebase (flavors), Shorebird updates, native Android and iOS code"
+    },
+    {
+      "icon": "dns",
+      "title": "Backend",
+      "description": "NestJS, Express, REST APIs, Knex"
+    },
+    {
+      "icon": "bolt",
+      "title": "Live updates and maps",
+      "description": "WebSockets (Socket.io), live tracking, Google Maps, Baato Maps"
+    },
+    {
+      "icon": "document_scanner",
+      "title": "AI features",
+      "description": "Reading text from photos (OCR), filling forms with AI"
+    },
+    {
+      "icon": "cloud",
+      "title": "Cloud and services",
+      "description": "Firebase (FCM, Analytics, Crashlytics), AWS, Sparrow SMS, Khalti, Fonepay"
+    },
+    {
+      "icon": "storage",
+      "title": "Databases",
+      "description": "PostgreSQL, MongoDB, MySQL"
+    },
+    {
+      "icon": "build",
+      "title": "Tools",
+      "description": "Git, Docker, CI/CD, Figma, Jira, Trello, Plane, Xcode, Android Studio, VS Code"
+    }
   ],
   "education": [
-    {"icon": "school", "title": "Bachelor's in Information Technology", "description": "Texas College of Management & IT, 2019 to 2023"},
-    {"icon": "menu_book", "title": "Higher Secondary (+2) in Science", "description": "D.A.V. College, Jawalakhel, Lalitpur"},
-    {"icon": "backpack", "title": "School", "description": "Modern Boarding Higher Secondary School"}
+    {
+      "icon": "school",
+      "title": "Bachelor's in Information Technology",
+      "description": "Texas College of Management & IT, 2019 to 2023"
+    },
+    {
+      "icon": "menu_book",
+      "title": "Higher Secondary (+2) in Science",
+      "description": "D.A.V. College, Jawalakhel, Lalitpur"
+    },
+    {
+      "icon": "backpack",
+      "title": "School",
+      "description": "Modern Boarding Higher Secondary School"
+    }
   ]
 }
